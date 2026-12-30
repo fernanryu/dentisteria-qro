@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EDF1F5">
+  <meta name="description" content="Centro de especialidades odontológicas en Plaza Las Misiones, El Pueblito. Dentistería Qro ofrece atención personalizada para ayudarte a mostrar la mejor versión de tu sonrisa. 🦷">
+  <title>Dentistería Qro | Consultorio dental en El Pueblito, Querétaro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #edf1f5;
+      --white: #fff;
+      --ink: #1f2933;
+      --muted: #596675;
+      --line: #d5dce4;
+      --teal: #4a5d73;
+      --teal-light: #edf1f5;
+      --gold: #4a5d73;
+      --whatsapp: #4a5d73;
+      --serif: "Instrument Serif", Georgia, serif;
+      --sans: "Plus Jakarta Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      margin: 0;
+      color: var(--teal);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .serif { font-family: var(--serif); font-weight: 400; font-style: italic; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(237, 241, 245, .94);
+      border-bottom: 1px solid rgba(31, 41, 51, .1);
+      backdrop-filter: blur(14px);
+    }
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 800;
+      letter-spacing: -.035em;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(74, 93, 115, .3);
+      border-radius: 50%;
+      color: var(--teal);
+      font-family: var(--serif);
+      font-size: 1.35rem;
+    }
+    nav { display: flex; align-items: center; gap: 27px; }
+    nav a {
+      color: #4a5d73;
+      text-decoration: none;
+      font-size: .8rem;
+      font-weight: 700;
+    }
+    nav a:hover, .text-link:hover { color: var(--teal); }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 47px;
+      padding: 0 19px;
+      border: 1px solid transparent;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: .82rem;
+      font-weight: 800;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-whatsapp { background: var(--whatsapp); color: var(--white); }
+    .button-whatsapp:hover { background: #384759; }
+    .button-outline { border-color: rgba(12, 35, 64, .25); color: var(--ink); background: transparent; }
+    .button-dark { background: var(--ink); color: var(--white); }
+    .hero { padding: 66px 0 72px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(38px, 7vw, 88px);
+      align-items: center;
+    }
+    h1 {
+      max-width: 610px;
+      margin: 15px 0 17px;
+      color: var(--ink);
+      font-size: clamp(2.7rem, 5.2vw, 4.65rem);
+      line-height: 1.05;
+      letter-spacing: -.065em;
+    }
+    .hero-copy > p:not(.eyebrow) { max-width: 490px; margin: 0; color: var(--muted); font-size: 1rem; }
+    .process {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      align-items: center;
+      margin: 23px 0 27px;
+      color: var(--ink);
+      font-size: .78rem;
+      font-weight: 800;
+    }
+    .process span { color: var(--teal); }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; }
+    .hero-visual {
+      position: relative;
+      min-height: 480px;
+      overflow: hidden;
+      background: var(--teal-light);
+      border-radius: 3px;
+    }
+    .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+    .star { color: var(--gold); }
+    section { scroll-margin-top: 90px; }
+    .section { padding: 86px 0; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-bottom: 35px;
+    }
+    h2 {
+      max-width: 660px;
+      margin: 10px 0 0;
+      color: var(--ink);
+      font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+      line-height: 1.13;
+      letter-spacing: -.05em;
+    }
+    .section-intro { max-width: 420px; margin: 0; color: var(--muted); font-size: .88rem; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .service { min-height: 185px; padding: 25px; background: var(--white); }
+    .service-number { color: var(--teal); font-size: .72rem; font-weight: 800; letter-spacing: .1em; }
+    .service h3 { margin: 13px 0 7px; font-size: 1rem; letter-spacing: -.025em; }
+    .service p { margin: 0; color: var(--muted); font-size: .8rem; }
+    .service a { display: inline-block; margin-top: 15px; color: var(--teal); font-size: .76rem; font-weight: 800; text-decoration: none; }
+    .image-slot {
+      display: grid;
+      min-height: 240px;
+      place-items: center;
+      margin-top: 30px;
+      padding: 24px;
+      border: 1px dashed #aab6c3;
+      background: var(--teal-light);
+      color: #596675;
+      text-align: center;
+      font-size: .82rem;
+    }
+    .image-slot strong { display: block; color: var(--ink); }
+    .appointment { background: var(--ink); color: var(--white); }
+    .appointment h2 { color: var(--white); }
+    .appointment .eyebrow { color: #c4cfda; }
+    .appointment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; }
+    .appointment-copy { max-width: 490px; color: #d3dbe4; font-size: .9rem; }
+    .steps { display: grid; border-top: 1px solid rgba(255,255,255,.18); }
+    .step { display: grid; grid-template-columns: 47px 1fr; gap: 15px; padding: 17px 0; border-bottom: 1px solid rgba(255,255,255,.18); }
+    .step-num { color: #c4cfda; font-family: var(--serif); font-size: 1.45rem; }
+    .step strong { display: block; font-size: .86rem; }
+    .step p { margin: 4px 0 0; color: #d3dbe4; font-size: .76rem; }
+    .reviews { background: var(--white); }
+    .review-score {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 25px 0 30px;
+      border-bottom: 1px solid var(--line);
+    }
+    .score-main { display: flex; align-items: baseline; gap: 12px; }
+    .score-main strong { font-size: 1.65rem; letter-spacing: -.05em; }
+    .score-main span { color: var(--muted); font-size: .84rem; }
+    .review-track-wrap { overflow: hidden; margin-top: 30px; }
+    .review-track { display: flex; width: max-content; gap: 16px; animation: review-scroll 48s linear infinite; }
+    .review-track-wrap:hover .review-track,
+    .review-track-wrap.is-paused .review-track { animation-play-state: paused; }
+    .review-card {
+      display: grid;
+      width: clamp(230px, 27vw, 300px);
+      height: auto;
+      flex: 0 0 auto;
+      place-items: center;
+      overflow: hidden;
+      padding: 10px;
+      border: 1px solid #D5DCE4;
+      border-radius: 12px;
+      background: var(--white);
+    }
+    .review-card img { width: 100%; height: auto; object-fit: contain; border-radius: 10px; display: block; }
+    @keyframes review-scroll { to { transform: translateX(-50%); } }
+    .location { background: var(--paper); }
+    .location-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 38px; align-items: stretch; margin-top: 31px; }
+    .map-frame { width: 100%; min-height: 365px; border: 0; background: var(--teal-light); }
+    .location-details { padding: 10px 0; }
+    .detail { padding: 0 0 20px; margin-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .detail-label { display: block; margin-bottom: 5px; color: var(--teal); font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .detail p { margin: 0; color: #3f4b58; font-size: .88rem; }
+    .detail a { text-decoration: none; }
+    .location-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .service-bar { border-block: 1px solid var(--line); background: var(--white); }
+    .service-bar-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding-block: 21px; }
+    .service-bar-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #4a5d73;
+      font-size: .78rem;
+      font-weight: 700;
+      text-align: center;
+    }
+    .service-bar-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); flex: 0 0 auto; }
+    footer { padding: 46px 0; background: var(--ink); color: #d3dce6; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 36px; font-size: .78rem; }
+    .footer-inner a { color: white; text-decoration: none; }
+    .footer-contact { display: grid; gap: 5px; }
+    .social-area { min-width: 560px; display: grid; gap: 14px; padding: 18px 22px; border: 1px solid rgba(213, 220, 228, .22); border-radius: 12px; background: rgba(255, 255, 255, .04); text-align: center; }
+    .social-title { color: white; font-size: .92rem; font-weight: 800; }
+    .social-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 0 14px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 5px;
+      color: white;
+      text-decoration: none;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+    .social-link:hover { background: rgba(255,255,255,.1); }
+    .social-link img { width: 22px; height: 22px; object-fit: contain; }
+    .preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: var(--paper);
+      opacity: 1;
+      visibility: visible;
+      transform: scale(1);
+      transition: opacity .55s cubic-bezier(.22, 1, .36, 1), visibility .55s cubic-bezier(.22, 1, .36, 1), transform .55s cubic-bezier(.22, 1, .36, 1);
+    }
+    .preloader-logo {
+      width: min(240px, 64vw);
+      height: auto;
+      object-fit: contain;
+      animation: preloader-logo-enter .7s cubic-bezier(.22, 1, .36, 1) both;
+    }
+    .preloader-fallback {
+      color: #0C2340;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 8vw, 3rem);
+      line-height: 1;
+      text-align: center;
+    }
+    .preloader-line {
+      width: 120px;
+      height: 2px;
+      overflow: hidden;
+      border-radius: 99px;
+      background: rgba(12, 35, 64, .14);
+    }
+    .preloader-line::after {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      background: #1B6B6A;
+      content: "";
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: preloader-progress 1.15s cubic-bezier(.22, 1, .36, 1) both;
+    }
+    .preloader.is-done {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.03);
+      pointer-events: none;
+    }
+    body.is-loading { overflow: hidden; }
+    @keyframes preloader-logo-enter {
+      from { opacity: 0; transform: scale(.92); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes preloader-progress {
+      to { transform: scaleX(1); }
+    }
+    [hidden] { display: none !important; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 560px); }
+      .header-inner { min-height: 68px; }
+      nav { display: none; }
+      .header-inner > .button { min-height: 40px; padding-inline: 13px; font-size: .72rem; }
+      .brand { font-size: .8rem; }
+      .hero { padding: 48px 0 54px; }
+      .hero-grid, .appointment-grid, .location-grid { grid-template-columns: 1fr; }
+      .hero-grid { gap: 34px; }
+      .hero-visual { min-height: 380px; }
+      .section { padding: 65px 0; }
+      .section-head { align-items: flex-start; flex-direction: column; gap: 13px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service { min-height: auto; }
+      .appointment-grid { gap: 32px; }
+      .review-score { align-items: flex-start; flex-direction: column; }
+      .review-card { width: min(78vw, 280px); }
+      .map-frame { min-height: 300px; }
+      .service-bar-inner { grid-template-columns: 1fr; gap: 12px; padding-block: 18px; }
+      .service-bar-item { justify-content: flex-start; text-align: left; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .social-area { width: 100%; min-width: 0; }
+      .social-links { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .preloader { display: none !important; }
+      body.is-loading { overflow: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <img class="preloader-logo" src="logo.png" alt="" decoding="sync" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <span class="preloader-fallback" hidden>Dentistería Qro</span>
+    <div class="preloader-line"></div>
+  </div>
+  <script>
+    const CONFIG = {
+      wa: "524424250254",
+      tel: "+524424250254",
+      phoneDisplay: "442 425 0254",
+      msg: "Hola, me gustaría agendar una cita en Dentistería Qro.",
+      address: "Camino a los Olvera 172, Colinas del Bosque, Plaza Las Misiones, 76904 El Pueblito, Qro.",
+      coordinates: "20.5367835,-100.4218069",
+      directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=20.5367835%2C-100.4218069",
+      reviewsUrl: "https://www.google.com/maps/place/Dentister%C3%ADa+Qro+-+Consultorio+Dental/@20.5367835,-100.4980246,13z/data=!4m10!1m2!2m1!1sdentisteria+qro!3m6!1s0x85d345a08c9c829d:0xab200a5c74b4d54e!8m2!3d20.5367835!4d-100.4218069!15sCg9kZW50aXN0ZXJpYSBxcm9aESIPZGVudGlzdGVyaWEgcXJvkgENZGVudGFsX2NsaW5pY5oBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VSa2JpMTZUa04zRUFF4AEA-gEECAAQPA!16s%2Fg%2F11l2p3yyjt?hl=es-ES",
+      rating: "5.0",
+      reviewCount: 11,
+      instagramUrl: "https://www.instagram.com/dentisteriaqro?gwpx=ZWd5cm1remJ5ZjBo",
+      facebookUrl: "https://www.facebook.com/DentisteriaQueretaro",
+      email: "dentisteriaqro@gmail.com"
+    };
+
+    const W = (message) => `https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(message || CONFIG.msg)}`;
+
+  </script>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Dentistería Qro, inicio">
+        <!-- Coloca aquí el logo del consultorio en img/logo.png; si falta, se muestra la D. -->
+        <img src="logo.png" alt="Logo Dentistería Qro" width="34" height="34" style="border-radius:50%;object-fit:cover" onload="this.nextElementSibling.hidden=true" onerror="this.hidden=true">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>Dentistería Qro</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#atencion">Atención</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a class="button button-whatsapp" data-whatsapp href="#">Agendar por WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Consultorio dental · El Pueblito, Querétaro</p>
+          <h1>Tu salud dental con atención <span class="serif">cercana</span> y clara.</h1>
+          <p>En Dentistería Qro te explicamos tus opciones y te acompañamos en cada paso, desde la primera valoración hasta el cuidado de tu sonrisa. Somos un centro de especialidades odontológicas dedicado a ofrecerte la mejor versión de tu sonrisa 🦷</p>
+          <div class="process" aria-label="Nuestro proceso">
+            <span>Diagnóstico</span><span aria-hidden="true">→</span>
+            <span>Tratamiento</span><span aria-hidden="true">→</span>
+            <span>Sonrisa</span>
+          </div>
+          <div class="actions">
+            <a class="button button-whatsapp" data-whatsapp href="#">Solicitar una cita</a>
+            <a class="button button-outline" href="#atencion">Conoce la atención</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- Imagen principal de portada: img/logo.png -->
+          <img class="hero-photo" src="logo.png" alt="Logo de Dentistería Qro" style="object-fit:contain;padding:28px" onerror="this.hidden=true">
+        </div>
+      </div>
+    </section>
+
+    <div class="service-bar" aria-label="Servicios y atención">
+      <div class="wrap service-bar-inner">
+        <div class="service-bar-item"><span class="service-bar-dot"></span>Urgencias 24/7</div>
+        <div class="service-bar-item"><span class="service-bar-dot"></span>Aceptamos tarjetas de crédito y débito</div>
+        <div class="service-bar-item"><span class="service-bar-dot"></span>Cita previa recomendada</div>
+      </div>
+    </div>
+
+    <section class="section" id="atencion">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Atención dental</p><h2>Opciones de cuidado para atender tus necesidades.</h2></div>
+          <p class="section-intro">Cuéntanos qué necesitas. Por WhatsApp podemos orientarte y confirmar disponibilidad para tu visita.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service"><span class="service-number">01</span><h3>Limpieza dental y profilaxis</h3><p>Cuidado preventivo para mantener una buena higiene oral.</p><a data-service="Limpieza dental y profilaxis" href="#">Pedir información →</a></article>
+          <article class="service"><span class="service-number">02</span><h3>Resinas y estética dental</h3><p>Consulta opciones para restaurar o mejorar la apariencia de tus dientes.</p><a data-service="Resinas y estética dental" href="#">Pedir información →</a></article>
+          <article class="service"><span class="service-number">03</span><h3>Ortodoncia</h3><p>Solicita una valoración y conoce las alternativas disponibles.</p><a data-service="Ortodoncia" href="#">Pedir información →</a></article>
+          <article class="service"><span class="service-number">04</span><h3>Blanqueamiento dental</h3><p>Pregunta por una valoración y opciones de tratamiento.</p><a data-service="Blanqueamiento dental" href="#">Pedir información →</a></article>
+          <article class="service"><span class="service-number">05</span><h3>Extracciones y urgencias</h3><p>Contáctanos para revisar tu caso y la disponibilidad de atención.</p><a data-service="Extracciones o atención dental urgente" href="#">Pedir información →</a></article>
+          <article class="service"><span class="service-number">06</span><h3>Valoración dental</h3><p>Agenda una cita para conversar sobre tu salud dental y tus opciones.</p><a data-service="Valoración dental" href="#">Pedir información →</a></article>
+        </div>
+        <!-- Foto opcional de doctora/equipo: reemplaza este espacio con img/equipo.jpg (horizontal 16:9 o 4:3). -->
+        <div class="image-slot"><span><strong>Aquí va la foto de la doctora o del equipo (opcional)</strong>Reemplaza este espacio por la imagen cuando esté lista.</span></div>
+      </div>
+    </section>
+
+    <section class="section appointment">
+      <div class="wrap appointment-grid">
+        <div>
+          <p class="eyebrow">Tu visita, paso a paso</p>
+          <h2>Agenda con tiempo y llega con tranquilidad.</h2>
+          <p class="appointment-copy">Recomendamos cita previa. Escríbenos para confirmar el horario disponible y recibir indicaciones antes de acudir al consultorio.</p>
+          <a class="button button-whatsapp" data-whatsapp href="#">Consultar disponibilidad</a>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-num">01</span><div><strong>Nos escribes</strong><p>Cuéntanos qué atención necesitas por WhatsApp.</p></div></div>
+          <div class="step"><span class="step-num">02</span><div><strong>Confirmamos tu cita</strong><p>Consulta disponibilidad y acuerda el horario antes de acudir.</p></div></div>
+          <div class="step"><span class="step-num">03</span><div><strong>Te recibimos</strong><p>Visítanos en Plaza Las Misiones, El Pueblito.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="opiniones">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Opiniones en Google</p><h2>La confianza también se construye escuchando.</h2></div>
+          <p class="section-intro">Consulta las opiniones directamente en Google Maps y recorre capturas de reseñas reales compartidas por pacientes.</p>
+        </div>
+        <div class="review-score">
+          <div class="score-main"><strong><span data-rating-num>5.0</span> <span class="star">★</span></strong><span data-rating-caption>· 11 reseñas en Google</span></div>
+          <a class="button button-outline" data-reviews-link href="#">Ver o escribir una reseña</a>
+        </div>
+        <div class="review-track-wrap" id="review-carousel" aria-label="Capturas de cinco reseñas reales de Google">
+          <div class="review-track">
+            <figure class="review-card"><img src="reseña1.png" alt="Captura de reseña real de Google, 1 de 5" loading="lazy"></figure>
+            <figure class="review-card"><img src="reseña2.png" alt="Captura de reseña real de Google, 2 de 5" loading="lazy"></figure>
+            <figure class="review-card"><img src="reseña3.png" alt="Captura de reseña real de Google, 3 de 5" loading="lazy"></figure>
+            <figure class="review-card"><img src="reseña4.png" alt="Captura de reseña real de Google, 4 de 5" loading="lazy"></figure>
+            <figure class="review-card"><img src="reseña5.png" alt="Captura de reseña real de Google, 5 de 5" loading="lazy"></figure>
+            <figure class="review-card" aria-hidden="true"><img src="reseña1.png" alt="" loading="lazy"></figure>
+            <figure class="review-card" aria-hidden="true"><img src="reseña2.png" alt="" loading="lazy"></figure>
+            <figure class="review-card" aria-hidden="true"><img src="reseña3.png" alt="" loading="lazy"></figure>
+            <figure class="review-card" aria-hidden="true"><img src="reseña4.png" alt="" loading="lazy"></figure>
+            <figure class="review-card" aria-hidden="true"><img src="reseña5.png" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location" id="ubicacion">
+      <div class="wrap">
+        <p class="eyebrow">Visítanos en El Pueblito</p>
+        <h2>Encuentra el consultorio en Plaza Las Misiones.</h2>
+        <div class="location-grid">
+          <iframe class="map-frame" title="Mapa de Dentistería Qro en Plaza Las Misiones" src="https://maps.google.com/maps?q=20.5367835%2C-100.4218069&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="location-details">
+            <div class="detail"><span class="detail-label">Dirección</span><p id="address">Camino a los Olvera 172, Colinas del Bosque, Plaza Las Misiones, 76904 El Pueblito, Qro.</p></div>
+            <div class="detail"><span class="detail-label">Horario</span><p>Confirmar horario por WhatsApp</p></div>
+            <div class="detail"><span class="detail-label">Teléfono y WhatsApp</span><p><a id="phone" href="tel:+524424250254">442 425 0254</a></p></div>
+            <div class="detail"><span class="detail-label">Pagos y citas</span><p>Aceptamos tarjetas de crédito y débito. Recomendamos agendar cita previa.</p></div>
+            <div class="location-actions"><a class="button button-dark" id="directions" href="#" target="_blank" rel="noopener noreferrer">Cómo llegar</a><a class="button button-whatsapp" data-whatsapp href="#">Confirmar por WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-contact">
+        <span>Dentistería Qro - Consultorio Dental · El Pueblito, Querétaro</span>
+        <a id="footer-phone" href="tel:+524424250254">442 425 0254</a>
+      </div>
+      <div class="social-area">
+        <span class="social-title">Contáctanos · Síguenos en redes</span>
+        <div class="social-links">
+          <a class="social-link" id="instagram-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram">
+            <img src="instagram.png" alt="" loading="lazy">
+            Instagram
+          </a>
+          <a class="social-link" id="facebook-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Facebook">
+            <img src="facebook.png" alt="" loading="lazy">
+            Facebook
+          </a>
+          <a class="social-link" id="email-link" href="mailto:dentisteriaqro@gmail.com" aria-label="Enviar correo a Dentistería Qro">
+            <img src="gmail.png" alt="" loading="lazy">
+            dentisteriaqro@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll("[data-whatsapp]").forEach((link) => { link.href = W(); });
+    document.querySelectorAll("[data-service]").forEach((link) => {
+      link.href = W(`Hola, quisiera información sobre ${link.dataset.service}.`);
+    });
+    document.querySelectorAll("[data-reviews-link]").forEach((link) => {
+      link.href = CONFIG.reviewsUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    });
+    document.getElementById("directions").href = CONFIG.directionsUrl;
+    document.getElementById("instagram-link").href = CONFIG.instagramUrl;
+    document.getElementById("facebook-link").href = CONFIG.facebookUrl;
+    document.getElementById("email-link").href = `mailto:${CONFIG.email}`;
+    document.querySelector("[data-rating-num]").textContent = CONFIG.rating;
+    document.querySelector("[data-rating-caption]").textContent = `· ${CONFIG.reviewCount} reseñas en Google`;
+
+    document.querySelectorAll("#phone, #footer-phone").forEach((link) => {
+      link.href = `tel:${CONFIG.tel}`;
+      link.textContent = CONFIG.phoneDisplay;
+    });
+    document.querySelectorAll(".phone-text").forEach((element) => { element.textContent = CONFIG.phoneDisplay; });
+
+    const reviewCarousel = document.getElementById("review-carousel");
+    reviewCarousel.addEventListener("touchstart", () => reviewCarousel.classList.add("is-paused"), { passive: true });
+    reviewCarousel.addEventListener("touchend", () => {
+      window.setTimeout(() => reviewCarousel.classList.remove("is-paused"), 1200);
+    }, { passive: true });
+    reviewCarousel.addEventListener("touchcancel", () => reviewCarousel.classList.remove("is-paused"), { passive: true });
+  </script>
+  <script>
+    (() => {
+      const preloader = document.getElementById("preloader");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        preloader.remove();
+        return;
+      }
+
+      document.body.classList.add("is-loading");
+      const startedAt = performance.now();
+      let isHidden = false;
+      const hidePreloader = () => {
+        if (isHidden) return;
+        const remaining = 1200 - (performance.now() - startedAt);
+        if (remaining > 0) {
+          window.setTimeout(hidePreloader, remaining);
+          return;
+        }
+        isHidden = true;
+        preloader.classList.add("is-done");
+        document.body.classList.remove("is-loading");
+        window.setTimeout(() => preloader.remove(), 600);
+      };
+
+      if (document.readyState === "complete") hidePreloader();
+      else window.addEventListener("load", hidePreloader, { once: true });
+      window.setTimeout(hidePreloader, 2200);
+    })();
+  </script>
+</body>
+</html>
